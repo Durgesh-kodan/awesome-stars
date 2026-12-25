@@ -101,7 +101,7 @@
 - [Durgesh-kodan/Durgesh-kodan](https://github.com/Durgesh-kodan/Durgesh-kodan) - 
 - [Durgesh-kodan/wallpapers](https://github.com/Durgesh-kodan/wallpapers) - wallpapers go burrr
 - [carpedm20/awesome-hacking](https://github.com/carpedm20/awesome-hacking) - A curated list of awesome Hacking tutorials, tools and resources
-- [vitalysim/Awesome-Hacking-Resources](https://github.com/vitalysim/Awesome-Hacking-Resources) - A collection of hacking / penetration testing resources to make you better!
+- [ntegrals/Awesome-Hacking-Resources](https://github.com/ntegrals/Awesome-Hacking-Resources) - A collection of hacking / penetration testing resources to make you better!
 
 ## Python 
 
